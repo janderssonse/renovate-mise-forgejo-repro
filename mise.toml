@@ -1,0 +1,3 @@
+[tools]
+"forgejo:forgejo/runner" = { version = "13.2.0", api_url = "https://code.forgejo.org/api/v1", bin = "forgejo-runner" }
+"forgejo:forgejo/forgejo" = "17.0.0"
